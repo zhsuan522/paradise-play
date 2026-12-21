@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var t=r(d[0]),n=r(d[1]),u=r(d[2]),o=r(d[3]);function c(){const{game:c}=(0,n.useGame)();return(0,o.jsx)(t.Redirect,{href:c?(0,u.needsOpening)(c)?"/intro":"/(tabs)/treehouse":"/welcome"})}},774,[817,819,865,6]);
