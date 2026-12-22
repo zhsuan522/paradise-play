@@ -7,16 +7,9 @@
     <meta name="theme-color" content="#fff8ef" />
     <link rel="apple-touch-icon" href="/paradise-play/paw.png" />
     <script>
-      (function () {
-        var invite = new URLSearchParams(location.hash.slice(1)).get("team");
-        if (!invite || !/^[a-f0-9]{48}$/.test(invite)) return;
-        try {
-          localStorage.setItem("paradise-play.invite", invite);
-        } catch (e) {
-          // Storage may be disabled. The site can still show the game.
-        }
-        history.replaceState(null, "", location.pathname + location.search);
-      })();
+      if (new URLSearchParams(location.hash.slice(1)).has("team"))
+        history.replaceState(history.state, "", location.pathname + location.search);
+      try { localStorage.removeItem("paradise-play.invite"); } catch {}
     </script>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
@@ -48,6 +41,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/paradise-play/_expo/static/js/web/__expo-metro-runtime-bb21d83bfcba176144b133f9db5631d8.js" defer></script><script src="/paradise-play/_expo/static/js/web/__common-1413c2a29f20d815b43bb0fd07e9fbf3.js" defer></script><script src="/paradise-play/_expo/static/js/web/entry-08c2ff01487bdd9e368c4e595fb6ffd5.js" defer></script>
+  <script src="/paradise-play/_expo/static/js/web/__expo-metro-runtime-bb21d83bfcba176144b133f9db5631d8.js" defer></script><script src="/paradise-play/_expo/static/js/web/__common-84b1475ea7c1c5098ae213631e3b637c.js" defer></script><script src="/paradise-play/_expo/static/js/web/entry-09e0a84ba2ac95b11dc6a1e23ee3f9d5.js" defer></script>
 </body>
 </html>
